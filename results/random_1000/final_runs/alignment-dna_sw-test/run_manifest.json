@@ -1,0 +1,59 @@
+{
+  "run_ids": {
+    "dna_sw": "dna_sw-raw-test-frozen-p1nodes"
+  },
+  "benchmark_version": "v2_k1000",
+  "benchmark_manifest_sha256": "e8fcfb06d6bdd23c6ec6f50a1044f6b66137916f242a090a59471e293b380522",
+  "candidates_unlabeled_sha256": "e32283cb6f92f7a137e321d2d8ccb4eed16c901d5048f73e6eba0cb885870f50",
+  "split": "test",
+  "methods": {
+    "dna_sw": {
+      "representation": "dna",
+      "match": 2,
+      "mismatch": -3,
+      "gap_open": 5,
+      "gap_extend": 2,
+      "normalize": false
+    }
+  },
+  "library": "parasail 1.3.4 (sw_striped_profile_sat, score only, 1 thread per task)",
+  "config_path": "/home/hwang302/.local/sequence_project_repo/sequences_project/benchmark/configs/alignment.yaml",
+  "config_sha256": "8391e8797dc6ec2a538adde7ea0df232b6f4ce8955ddbd1f340060d3c8813491",
+  "code_commit": "426368668ca56a66bd7d2e5282ff7c1ed92ab61c",
+  "code_dirty": false,
+  "code_sha256": {
+    "src/alignment/sw.py": "582386c5188e6ad4cac8952dafbf204a20ae7d2882ff98b5f2b9af554082b854",
+    "scripts/run_alignment.py": "e4296bc5e39e2d75630e5d05765afdf09b96c9349818f049534ca22895e8e269"
+  },
+  "command": "/home/hwang302/.local/sequence_project_repo/env/bin/python benchmark/scripts/run_alignment.py --data data/v2_k1000 --split test --methods dna_sw --workers 1 --repeats 3 --warmup 10 --run-tag frozen-p1nodes --out results/v2_k1000/final_runs/alignment-dna_sw-test",
+  "versions": {
+    "python": "3.11.18",
+    "parasail": "1.3.4",
+    "pandas": "3.1.2",
+    "numpy": "2.4.6"
+  },
+  "host": "c20",
+  "cpu_model": "Intel(R) Xeon(R) Silver 4110 CPU @ 2.10GHz",
+  "cpus_visible": 32,
+  "slurm_job_id": "1959357",
+  "slurm_cpus": "1",
+  "workers": 1,
+  "threads_per_task": 1,
+  "cache_mode": "cold",
+  "timing_protocol": "all tasks; 10 untimed warm-up task(s) per method, 3 timed repeat(s); 1 worker process(es), 1 thread each, every task timed inside one process",
+  "warmup_tasks": 10,
+  "repeats": 3,
+  "timing_fields": {
+    "preprocess_ms": "query profile build",
+    "feature_ms": "self-score normalisation (0 if raw)",
+    "score_ms": "SW of query profile vs every candidate",
+    "select_ms": "always 0 (fixed method)",
+    "total_ms": "end-to-end wall time of the task (perf_counter), sequences already in RAM"
+  },
+  "date": "2026-12-07T15:43:26",
+  "n_tasks": 1922,
+  "n_pairs": 1922000,
+  "n_failed_pairs": 0,
+  "n_failed_tasks": 0,
+  "wall_seconds": 942.98
+}

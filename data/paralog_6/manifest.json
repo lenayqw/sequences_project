@@ -1,0 +1,20 @@
+{
+  "version": "v2_hard",
+  "settings": {
+    "candidates": 6,
+    "negatives": "hard",
+    "max_queries": null,
+    "seed": 42
+  },
+  "counts": {
+    "queries": {
+      "test": 5470,
+      "validation": 4198
+    },
+    "genes": 35679
+  },
+  "files": {
+    "candidates.tsv": "a16540b39e727407cee879ac899913cec250f6ba7d2bf42a6784847b131e4406",
+    "queries.tsv": "bc386eeab0103c29dc7104e577c623b24abf32b71019c5a075da4257f4d32f7d"
+  }
+}

@@ -1,0 +1,5 @@
+# Only needed to predict 3Di strings again with benchmark/structure_3di/predict_3di.py (GPU recommended)
+-r requirements.txt
+sentencepiece==0.2.3
+torch==2.15.0
+transformers==5.26.0

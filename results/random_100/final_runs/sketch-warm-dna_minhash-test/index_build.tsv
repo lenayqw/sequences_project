@@ -1,0 +1,15 @@
+run_id	method_id	target_species	n_genes	build_ms
+dna_minhash-test-warm-frozen	dna_minhash	MOUSE	10324	2116.651
+dna_minhash-test-warm-frozen	dna_minhash	CHICK	10242	2361.445
+dna_minhash-test-warm-frozen	dna_minhash	DANRE	11042	2468.871
+dna_minhash-test-warm-frozen	dna_minhash	DROME	6946	1477.227
+dna_minhash-test-warm-frozen	dna_minhash	CAEEL	5783	1111.49
+dna_minhash-test-warm-frozen	dna_minhash	DICDI	3781	807.675
+dna_minhash-test-warm-frozen	dna_minhash	YEAST	2794	617.313
+dna_minhash-test-warm-frozen	dna_minhash	ARATH	3952	807.109
+dna_minhash-test-warm-frozen	dna_minhash	ECOLI	3054	481.332
+dna_minhash-test-warm-frozen	dna_minhash	SALTY	3929	593.043
+dna_minhash-test-warm-frozen	dna_minhash	PSEAE	3734	587.717
+dna_minhash-test-warm-frozen	dna_minhash	BACSU	2723	435.893
+dna_minhash-test-warm-frozen	dna_minhash	MYCTU	1795	283.752
+dna_minhash-test-warm-frozen	dna_minhash	METJA	787	115.787

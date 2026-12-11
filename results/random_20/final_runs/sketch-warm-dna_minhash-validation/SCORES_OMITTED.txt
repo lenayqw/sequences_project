@@ -1,0 +1,3 @@
+pair_scores.tsv omitted from git to save space: scores are identical to ../sketch-dna_minhash-validation/pair_scores.tsv.gz
+(verified row by row, 0 mismatches).
+Regenerate with the command in run_manifest.json. This directory keeps the warm-mode timings (task_timings.tsv*) and index_build.tsv.

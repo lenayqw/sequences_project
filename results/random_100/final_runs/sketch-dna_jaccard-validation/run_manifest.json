@@ -1,0 +1,44 @@
+{
+  "benchmark_version": "v2_k100",
+  "benchmark_manifest_sha256": "07396026794e499d5c0a600773a2e40dba39f5f518a8b0ad0e0d39c97ec38257",
+  "data_dir": "data/v2_k100",
+  "split": "validation",
+  "task_list": null,
+  "methods": {
+    "dna_jaccard": {
+      "run_id": "dna_jaccard-validation-frozen",
+      "params": {
+        "k": 11
+      },
+      "config_hash": "84f6edfe63"
+    }
+  },
+  "config_file": "benchmark/configs/sketch.yaml",
+  "overrides": [],
+  "code_commit": "b2a7bf6f9882ad43de0c4920628595b3a1635a20+uncommitted",
+  "command": "benchmark/scripts/run_sketch.py --data data/v2_k100 --config benchmark/configs/sketch.yaml --split validation --methods dna_jaccard --repeats 3 --warmup 1 --workers 1 --run-tag frozen --out results/v2_k100/final_runs/sketch-dna_jaccard-validation",
+  "versions": {
+    "python": "3.11.18",
+    "sourmash": "4.9.4",
+    "pyyaml": "6.0.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2"
+  },
+  "hardware": {
+    "host": "c20",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4110 CPU @ 2.10GHz",
+    "logical_cpus": 32,
+    "slurm_job_id": "1959296"
+  },
+  "workers": 1,
+  "threads_per_worker": 1,
+  "cache_mode": "cold",
+  "repeats": 3,
+  "warmup_tasks": 1,
+  "date_utc": "2026-12-07T20:47:34.702581+00:00",
+  "query_count": 11903,
+  "failure_count": 0,
+  "wall_seconds_all_methods": 2818.447293333,
+  "timing_protocol": "Per task, time.perf_counter around sequence lookup + building all k-mer sets/sketches for the query and its candidates (preprocess_ms) + comparisons (score_ms); total_ms measured independently. FASTA loading excluded (common I/O). Cold mode: nothing cached across tasks. Reported timings must use --workers 1.",
+  "kmer_semantics": "DNA: canonical distinct k-mers (sourmash convention); protein: distinct amino-acid k-mers, k in amino acids. Empty k-mer set gives score 0 with empty=1 in diagnostics."
+}

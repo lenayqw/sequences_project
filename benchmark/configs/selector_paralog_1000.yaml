@@ -1,0 +1,15 @@
+# Frozen 2026-12-07 from paralog_1000 validation, before any test run. Run: run_adaptive.py --mode infer --warm
+status: FROZEN
+benchmark_version: v2_k1000_hard
+stages:
+- method: protein_minhash
+  min_margin: 0.0
+  min_top: 0.02142857142857143
+fallback:
+  method: protein_sw
+  type: fixed
+method_params:
+  protein_minhash:
+    k: 4
+    n: 1024
+    seed: 42

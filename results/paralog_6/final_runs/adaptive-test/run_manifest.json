@@ -1,0 +1,75 @@
+{
+  "method_id": "adaptive",
+  "run_id": "adaptive-test",
+  "benchmark_version": "v2_hard",
+  "benchmark_manifest_sha256": "a8e5393d63c862577b3f2f29ea7bbfd3308e7f71cd949a0b1f690fb547771402",
+  "split": "test",
+  "selector_config": "benchmark/configs/selector_v2_hard.yaml",
+  "selector_config_sha256": "1a1ce4377a01342fc5cb472786d11884aaecaa25cae671bab745af15f5c7e239",
+  "policy": {
+    "stages": [
+      {
+        "method": "protein_minhash",
+        "min_margin": 0.0,
+        "min_top": 0.060546875
+      }
+    ],
+    "fallback": {
+      "method": "protein_sw",
+      "type": "fixed"
+    }
+  },
+  "method_params": {
+    "dna_minhash": {
+      "k": 9,
+      "n": 1024,
+      "seed": 42
+    },
+    "protein_minhash": {
+      "k": 4,
+      "n": 1024,
+      "seed": 42
+    },
+    "dna_jaccard": {
+      "k": 11
+    },
+    "protein_jaccard": {
+      "k": 4
+    },
+    "dna_sw": {},
+    "protein_sw": {}
+  },
+  "alignment_scorer": "alignment.scoring:score_task",
+  "code_commit": "5e6ef9ccbc1fe322d6843d6d19c03c72d45e88ae",
+  "command": "benchmark/scripts/run_adaptive.py --mode infer --data data/v2_hard --config benchmark/configs/selector_v2_hard.yaml --split test --repeats 3 --out results/v2_hard/final_runs/adaptive-test --check-against results/v2_hard/final_runs/sketch-protein_minhash-test results/v2_hard/final_runs/alignment-protein_sw-test",
+  "versions": {
+    "python": "3.11.18",
+    "sourmash": "4.9.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyyaml": "6.0.4"
+  },
+  "hardware": {
+    "host": "login",
+    "cpu_model": "QEMU Virtual CPU version 2.5+",
+    "logical_cpus": 24,
+    "slurm_job_id": null
+  },
+  "workers": 1,
+  "cache_mode": "cold",
+  "repeats": 3,
+  "warmup_tasks": 1,
+  "date_utc": "2026-12-07T19:54:26.367710+00:00",
+  "query_count": 5470,
+  "failure_count": 0,
+  "method_usage": {
+    "protein_minhash": 4363,
+    "protein_sw": 1107
+  },
+  "parity_check": {
+    "compared_pairs": 32820,
+    "mismatched_pairs": 0,
+    "not_in_cache": 0
+  },
+  "timing_protocol": "Per task: total_ms = end-to-end wall time of the policy (all sketch stages it reaches, decision logic, selected alignment). feature_ms = sketch stages, score_ms = alignment stage, select_ms = remainder (decision + lookups). FASTA loading excluded. Cold mode."
+}

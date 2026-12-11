@@ -1,0 +1,25 @@
+{
+  "mode": "calibrate",
+  "split": "validation",
+  "n_policies": 11365,
+  "n_tasks": 4198,
+  "baseline_runs": {
+    "dna_minhash": "results/v2_hard/final_runs/sketch-dna_minhash-validation",
+    "protein_minhash": "results/v2_hard/final_runs/sketch-protein_minhash-validation",
+    "dna_jaccard": "results/v2_hard/final_runs/sketch-dna_jaccard-validation",
+    "protein_jaccard": "results/v2_hard/final_runs/sketch-protein_jaccard-validation",
+    "dna_sw": "results/v2_hard/final_runs/alignment-dna_sw-validation",
+    "protein_sw": "results/v2_hard/final_runs/alignment-protein_sw-validation"
+  },
+  "command": "benchmark/scripts/run_adaptive.py --mode calibrate --data data/v2_hard --baseline dna_minhash=results/v2_hard/final_runs/sketch-dna_minhash-validation protein_minhash=results/v2_hard/final_runs/sketch-protein_minhash-validation dna_jaccard=results/v2_hard/final_runs/sketch-dna_jaccard-validation protein_jaccard=results/v2_hard/final_runs/sketch-protein_jaccard-validation dna_sw=results/v2_hard/final_runs/alignment-dna_sw-validation protein_sw=results/v2_hard/final_runs/alignment-protein_sw-validation --out results/v2_hard/calibration-validation",
+  "code_commit": "192ecd0f805d657e29a1be3bb9ed7ca5748a7ae7+uncommitted",
+  "versions": {
+    "python": "3.11.18",
+    "sourmash": "4.9.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyyaml": "6.0.4"
+  },
+  "date_utc": "2026-12-07T19:52:18.364288+00:00",
+  "note": "Costs are replay estimates (sum of measured per-task mean total_ms of the methods a policy runs). Not actual runtimes."
+}

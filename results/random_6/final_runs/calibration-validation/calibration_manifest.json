@@ -1,0 +1,25 @@
+{
+  "mode": "calibrate",
+  "split": "validation",
+  "n_policies": 11365,
+  "n_tasks": 11903,
+  "baseline_runs": {
+    "dna_minhash": "results/v2/final_runs/sketch-validation",
+    "protein_minhash": "results/v2/final_runs/sketch-validation",
+    "dna_jaccard": "results/v2/final_runs/sketch-validation",
+    "protein_jaccard": "results/v2/final_runs/sketch-validation",
+    "dna_sw": "results/v2/final_runs/alignment-validation",
+    "protein_sw": "results/v2/final_runs/alignment-validation"
+  },
+  "command": "benchmark/scripts/run_adaptive.py --mode calibrate --data data/v2 --baseline dna_minhash=results/v2/final_runs/sketch-validation protein_minhash=results/v2/final_runs/sketch-validation dna_jaccard=results/v2/final_runs/sketch-validation protein_jaccard=results/v2/final_runs/sketch-validation dna_sw=results/v2/final_runs/alignment-validation protein_sw=results/v2/final_runs/alignment-validation --out results/v2/calibration-validation",
+  "code_commit": "16feaa1c25ff6c99cd97d8174bc9ebd3c0861ce5",
+  "versions": {
+    "python": "3.11.18",
+    "sourmash": "4.9.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyyaml": "6.0.4"
+  },
+  "date_utc": "2026-12-07T00:38:17.038285+00:00",
+  "note": "Costs are replay estimates (sum of measured per-task mean total_ms of the methods a policy runs). Not actual runtimes."
+}

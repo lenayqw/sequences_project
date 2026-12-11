@@ -1,0 +1,20 @@
+{
+  "version": "v2_k100",
+  "settings": {
+    "candidates": 100,
+    "negatives": "random",
+    "max_queries": null,
+    "seed": 42
+  },
+  "counts": {
+    "queries": {
+      "test": 17004,
+      "validation": 11903
+    },
+    "genes": 81912
+  },
+  "files": {
+    "candidates.tsv": "24ae3862a47fc128a8dd6536e241da1d79fac094bdf20e9802235d496f3c2002",
+    "queries.tsv": "f0fba3b75ba827a4f1e9e4130ae1c010ba77adc3853333f55136acd1d7348ea4"
+  }
+}

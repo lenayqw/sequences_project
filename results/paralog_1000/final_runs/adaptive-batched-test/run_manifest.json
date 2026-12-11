@@ -1,0 +1,74 @@
+{
+  "method_id": "adaptive",
+  "run_id": "adaptive-test",
+  "benchmark_version": "v2_k1000_hard",
+  "benchmark_manifest_sha256": "c1a8622ca6981a09fdb787052ccb6e04d37deb8cf4c59ec0f0df595101e56d2d",
+  "split": "test",
+  "selector_config": "benchmark/configs/selector_v2_k1000_hard_batched.yaml",
+  "selector_config_sha256": "1a6ac03b3fd9895bca3e8a9673043c293c8f200062a0499fdc28425fe3ed88d0",
+  "policy": {
+    "stages": [
+      {
+        "method": "protein_minhash",
+        "min_margin": 0.0,
+        "min_top": 0.02142857142857143
+      }
+    ],
+    "fallback": {
+      "method": "protein_sw",
+      "type": "fixed"
+    }
+  },
+  "method_params": {
+    "dna_minhash": {
+      "k": 9,
+      "n": 1024,
+      "seed": 42
+    },
+    "protein_minhash": {
+      "k": 4,
+      "n": 1024,
+      "seed": 42
+    },
+    "dna_jaccard": {
+      "k": 11
+    },
+    "protein_jaccard": {
+      "k": 4
+    }
+  },
+  "alignment_scorer": "alignment.scoring:score_task",
+  "code_commit": "756d34fb1565a0049c02215b47cc681f9ef3ffa0",
+  "command": "benchmark/scripts/run_adaptive.py --mode infer --data data/v2_k1000_hard --config benchmark/configs/selector_v2_k1000_hard_batched.yaml --split test --repeats 3 --warm --batched --out results/v2_k1000_hard/final_runs/adaptive-batched-test --check-against results/v2_k1000_hard/final_runs/sketch-protein_minhash-test results/v2_k1000_hard/final_runs/sketch-dna_minhash-test results/v2_k1000_hard/final_runs/alignment-protein_sw-test results/v2_k1000_hard/final_runs/alignment-dna_sw-test",
+  "versions": {
+    "python": "3.11.18",
+    "sourmash": "4.9.4",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "pyyaml": "6.0.4"
+  },
+  "hardware": {
+    "host": "c24",
+    "cpu_model": "Intel(R) Xeon(R) Silver 4110 CPU @ 2.10GHz",
+    "logical_cpus": 32,
+    "slurm_job_id": "1960347"
+  },
+  "workers": 1,
+  "cache_mode": "warm_batched",
+  "repeats": 3,
+  "index_build_ms_total": 27392.785,
+  "warmup_tasks": 1,
+  "date_utc": "2026-12-08T03:05:25.899502+00:00",
+  "query_count": 1922,
+  "failure_count": 0,
+  "method_usage": {
+    "protein_minhash": 1447,
+    "protein_sw": 475
+  },
+  "parity_check": {
+    "compared_pairs": 1922000,
+    "mismatched_pairs": 0,
+    "not_in_cache": 0
+  },
+  "timing_protocol": "Per task: total_ms = end-to-end wall time of the policy (all sketch stages it reaches, decision logic, selected alignment). feature_ms = sketch stages, score_ms = alignment stage, select_ms = remainder (decision + lookups). FASTA loading excluded. Cold mode unless --warm (sketch index excluded, see index_build.tsv); --batched: MinHash stages compare in one vectorised pass."
+}

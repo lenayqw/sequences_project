@@ -1,0 +1,15 @@
+run_id	method_id	target_species	n_genes	build_ms
+protein_jaccard-validation-warm-frozen	protein_jaccard	MOUSE	9947	1728.867
+protein_jaccard-validation-warm-frozen	protein_jaccard	CHICK	9956	1657.085
+protein_jaccard-validation-warm-frozen	protein_jaccard	DANRE	10663	1651.083
+protein_jaccard-validation-warm-frozen	protein_jaccard	DROME	6724	857.522
+protein_jaccard-validation-warm-frozen	protein_jaccard	CAEEL	5516	604.271
+protein_jaccard-validation-warm-frozen	protein_jaccard	DICDI	3694	468.074
+protein_jaccard-validation-warm-frozen	protein_jaccard	YEAST	2680	317.679
+protein_jaccard-validation-warm-frozen	protein_jaccard	ARATH	3630	429.311
+protein_jaccard-validation-warm-frozen	protein_jaccard	ECOLI	1237	124.547
+protein_jaccard-validation-warm-frozen	protein_jaccard	SALTY	3927	336.66
+protein_jaccard-validation-warm-frozen	protein_jaccard	PSEAE	3499	527.198
+protein_jaccard-validation-warm-frozen	protein_jaccard	BACSU	2412	197.363
+protein_jaccard-validation-warm-frozen	protein_jaccard	MYCTU	1589	147.411
+protein_jaccard-validation-warm-frozen	protein_jaccard	METJA	661	46.121

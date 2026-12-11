@@ -1,0 +1,15 @@
+# Adaptive selector for the toy data. Same rule as selector_random_20.yaml, because data/toy is a subset of random_20.
+status: FROZEN
+benchmark_version: toy
+stages:
+- method: protein_minhash
+  min_margin: 0.0
+  min_top: 0.03663004666038686
+fallback:
+  method: protein_sw
+  type: fixed
+method_params:
+  protein_minhash:
+    k: 4
+    n: 1024
+    seed: 42

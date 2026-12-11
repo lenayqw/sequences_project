@@ -1,0 +1,20 @@
+{
+  "version": "v2_k1000_hard",
+  "settings": {
+    "candidates": 1000,
+    "negatives": "realistic",
+    "max_queries": 250,
+    "seed": 42
+  },
+  "counts": {
+    "queries": {
+      "test": 1922,
+      "validation": 1317
+    },
+    "genes": 72143
+  },
+  "files": {
+    "candidates.tsv": "61a4a50da8a2fe846561ee394226e3b6828a1bf4d6ed001fa93163aa0eefc2be",
+    "queries.tsv": "ba6b0077bce4bcc521f58e3bf886614a3dea66afe343323cb0ff523ba293f334"
+  }
+}

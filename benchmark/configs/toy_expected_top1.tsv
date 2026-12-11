@@ -1,0 +1,11 @@
+method_id	expected_top1
+protein_sw	1.0
+dna_sw	0.7857
+3di_sw	1.0
+protein_jaccard	0.881
+protein_minhash	0.881
+dna_jaccard	0.5714
+dna_minhash	0.4048
+3di_jaccard	0.9762
+3di_minhash	0.9762
+adaptive	1.0

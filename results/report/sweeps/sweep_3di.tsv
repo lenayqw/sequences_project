@@ -1,0 +1,7 @@
+method_id	k	n	split	top1	mrr	top1_ci_low	top1_ci_high
+3di_jaccard	2		validation	0.9919	0.9953	0.9895	0.9945
+3di_jaccard	3		validation	0.9948	0.997	0.9926	0.9971
+3di_jaccard	4		validation	0.9949	0.9971	0.993	0.9969
+3di_jaccard	5		validation	0.9936	0.9965	0.9911	0.9962
+3di_jaccard	6		validation	0.9931	0.9962	0.9906	0.9956
+3di_jaccard	7		validation	0.9913	0.9951	0.9878	0.9946

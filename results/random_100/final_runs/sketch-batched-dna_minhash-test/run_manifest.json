@@ -1,0 +1,34 @@
+{
+  "benchmark_version": "v2_k100",
+  "benchmark_manifest_sha256": "07396026794e499d5c0a600773a2e40dba39f5f518a8b0ad0e0d39c97ec38257",
+  "data_dir": "data/v2_k100",
+  "split": "test",
+  "methods": {
+    "dna_minhash": {
+      "run_id": "dna_minhash-test-warm-batched-frozen",
+      "params": {
+        "k": 9,
+        "n": 1024,
+        "seed": 42
+      }
+    }
+  },
+  "config_file": "benchmark/configs/sketch.yaml",
+  "code_commit": "cbef91923a0e98446432b8c757a8879600dc32dd",
+  "command": "benchmark/scripts/run_sketch_warm.py --data data/v2_k100 --config benchmark/configs/sketch.yaml --split test --methods dna_minhash --repeats 3 --warmup 1 --run-tag frozen --batched --out results/v2_k100/final_runs/sketch-batched-dna_minhash-test --check-against results/v2_k100/final_runs/sketch-dna_minhash-test",
+  "cache_mode": "warm_batched",
+  "repeats": 3,
+  "warmup_tasks": 1,
+  "workers": 1,
+  "threads_per_worker": 1,
+  "date_utc": "2026-12-08T02:50:59.476949+00:00",
+  "query_count": 17004,
+  "failure_count": 0,
+  "index_build_ms_total": 54197.014,
+  "parity_vs_cold": {
+    "compared": 1700400,
+    "mismatched": 0,
+    "missing": 0
+  },
+  "timing_protocol": "Index (all candidate features per target species; with --batched also the hash vocabulary and id arrays) built once per method, timed in index_build.tsv, excluded from task time. Per task: query feature build (preprocess_ms) + comparisons (score_ms); total_ms measured independently. FASTA loading excluded."
+}

@@ -1,0 +1,13 @@
+# Settings of the 3Di methods in run_3di_methods.py. Only k was tuned, on the validation split of data/random_6
+# (Top-1 for k = 2..7: 0.9919, 0.9948, 0.9949, 0.9936, 0.9931, 0.9913).
+methods:
+  3di_sw:
+    matrix_file: mat3di.out   # Foldseek's 3Di matrix and default gap costs
+    gap_open: 10              # a gap of length L costs gap_open + (L - 1) * gap_extend
+    gap_extend: 1
+  3di_jaccard:
+    k: 4
+  3di_minhash:
+    k: 4
+    n: 1024                   # sketch size, same as for protein MinHash
+    seed: 42

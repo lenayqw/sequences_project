@@ -1,0 +1,8 @@
+# Frozen 2026-12-06 from random_6 validation. The 1 pp rule picked fixed protein_sw: no cascade was faster.
+status: FROZEN
+benchmark_version: v2
+stages: []
+fallback:
+  type: fixed
+  method: protein_sw
+method_params: {}

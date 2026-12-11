@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# results: only final run dirs are shared through git
+results/*
+!results/*/
+results/*/*
+!results/*/final_runs/
+!results/report/
+!results/report/**
+# local SLURM logs
+logs/
+# downloaded OMA data and ProstT5 weights, only needed to rebuild the benchmarks
+/data/raw
+/data/clean
+/data/pairs
+/tools/

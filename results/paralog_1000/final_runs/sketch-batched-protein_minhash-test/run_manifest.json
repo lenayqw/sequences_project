@@ -1,0 +1,34 @@
+{
+  "benchmark_version": "v2_k1000_hard",
+  "benchmark_manifest_sha256": "c1a8622ca6981a09fdb787052ccb6e04d37deb8cf4c59ec0f0df595101e56d2d",
+  "data_dir": "data/v2_k1000_hard",
+  "split": "test",
+  "methods": {
+    "protein_minhash": {
+      "run_id": "protein_minhash-test-warm-batched-frozen",
+      "params": {
+        "k": 4,
+        "n": 1024,
+        "seed": 42
+      }
+    }
+  },
+  "config_file": "benchmark/configs/sketch.yaml",
+  "code_commit": "cbef91923a0e98446432b8c757a8879600dc32dd",
+  "command": "benchmark/scripts/run_sketch_warm.py --data data/v2_k1000_hard --config benchmark/configs/sketch.yaml --split test --methods protein_minhash --repeats 3 --warmup 1 --run-tag frozen --batched --out results/v2_k1000_hard/final_runs/sketch-batched-protein_minhash-test --check-against results/v2_k1000_hard/final_runs/sketch-protein_minhash-test",
+  "cache_mode": "warm_batched",
+  "repeats": 3,
+  "warmup_tasks": 1,
+  "workers": 1,
+  "threads_per_worker": 1,
+  "date_utc": "2026-12-08T02:50:15.320144+00:00",
+  "query_count": 1922,
+  "failure_count": 0,
+  "index_build_ms_total": 31624.268999999997,
+  "parity_vs_cold": {
+    "compared": 1922000,
+    "mismatched": 0,
+    "missing": 0
+  },
+  "timing_protocol": "Index (all candidate features per target species; with --batched also the hash vocabulary and id arrays) built once per method, timed in index_build.tsv, excluded from task time. Per task: query feature build (preprocess_ms) + comparisons (score_ms); total_ms measured independently. FASTA loading excluded."
+}

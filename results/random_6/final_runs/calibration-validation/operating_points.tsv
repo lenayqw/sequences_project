@@ -1,0 +1,6 @@
+tolerance	primary	best_fixed_policy	best_fixed_macro_top1	best_fixed_est_mean_ms	policy_id	family	macro_top1	macro_mrr	est_mean_ms	est_speedup_vs_best_fixed	policy_json
+0.0	False	fixed__protein_sw	0.9995511090622287	0.5732881990534598	fixed__protein_sw	fixed	0.9995511090622287	0.9997755545311143	0.5732881990534598	1.0	"{""fallback"": {""method"": ""protein_sw"", ""type"": ""fixed""}, ""stages"": []}"
+0.005	False	fixed__protein_sw	0.9995511090622287	0.5732881990534598	fixed__protein_sw	fixed	0.9995511090622287	0.9997755545311143	0.5732881990534598	1.0	"{""fallback"": {""method"": ""protein_sw"", ""type"": ""fixed""}, ""stages"": []}"
+0.01	True	fixed__protein_sw	0.9995511090622287	0.5732881990534598	fixed__protein_sw	fixed	0.9995511090622287	0.9997755545311143	0.5732881990534598	1.0	"{""fallback"": {""method"": ""protein_sw"", ""type"": ""fixed""}, ""stages"": []}"
+0.02	False	fixed__protein_sw	0.9995511090622287	0.5732881990534598	fixed__protein_sw	fixed	0.9995511090622287	0.9997755545311143	0.5732881990534598	1.0	"{""fallback"": {""method"": ""protein_sw"", ""type"": ""fixed""}, ""stages"": []}"
+0.05	False	fixed__protein_sw	0.9995511090622287	0.5732881990534598	fixed__protein_sw	fixed	0.9995511090622287	0.9997755545311143	0.5732881990534598	1.0	"{""fallback"": {""method"": ""protein_sw"", ""type"": ""fixed""}, ""stages"": []}"

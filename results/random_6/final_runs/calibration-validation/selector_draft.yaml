@@ -1,0 +1,34 @@
+status: DRAFT from validation calibration; review, then save as benchmark/configs/selector_<benchmark>.yaml
+benchmark_version: v2
+policy_id: fixed__protein_sw
+operating_point:
+  tolerance_top1: 0.01
+  validation_macro_top1: 0.9995511090622287
+  validation_est_mean_ms: 0.5732881990534598
+  best_fixed_policy: fixed__protein_sw
+  best_fixed_macro_top1: 0.9995511090622287
+stages: []
+fallback:
+  method: protein_sw
+  type: fixed
+method_params:
+  dna_minhash:
+    k: 9
+    n: 1024
+    seed: 42
+  protein_minhash:
+    k: 4
+    n: 1024
+    seed: 42
+  dna_jaccard:
+    k: 11
+  protein_jaccard:
+    k: 4
+baseline_runs:
+  dna_minhash: results/v2/final_runs/sketch-validation
+  protein_minhash: results/v2/final_runs/sketch-validation
+  dna_jaccard: results/v2/final_runs/sketch-validation
+  protein_jaccard: results/v2/final_runs/sketch-validation
+  dna_sw: results/v2/final_runs/alignment-validation
+  protein_sw: results/v2/final_runs/alignment-validation
+calibration_dir: results/v2/calibration-validation

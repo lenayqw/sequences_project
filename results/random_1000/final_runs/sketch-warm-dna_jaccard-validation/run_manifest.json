@@ -1,0 +1,28 @@
+{
+  "benchmark_version": "v2_k1000",
+  "benchmark_manifest_sha256": "e8fcfb06d6bdd23c6ec6f50a1044f6b66137916f242a090a59471e293b380522",
+  "data_dir": "data/v2_k1000",
+  "split": "validation",
+  "methods": {
+    "dna_jaccard": {
+      "run_id": "dna_jaccard-validation-warm-frozen",
+      "params": {
+        "k": 11
+      }
+    }
+  },
+  "config_file": "benchmark/configs/sketch.yaml",
+  "code_commit": "426368668ca56a66bd7d2e5282ff7c1ed92ab61c+uncommitted",
+  "command": "benchmark/scripts/run_sketch_warm.py --data data/v2_k1000 --config benchmark/configs/sketch.yaml --split validation --methods dna_jaccard --repeats 3 --warmup 1 --run-tag frozen --out results/v2_k1000/final_runs/sketch-warm-dna_jaccard-validation",
+  "cache_mode": "warm",
+  "repeats": 3,
+  "warmup_tasks": 1,
+  "workers": 1,
+  "threads_per_worker": 1,
+  "date_utc": "2026-12-07T20:19:33.615910+00:00",
+  "query_count": 1317,
+  "failure_count": 0,
+  "index_build_ms_total": 54268.26400000001,
+  "parity_vs_cold": null,
+  "timing_protocol": "Index (all candidate features per target species) built once per method, timed in index_build.tsv, excluded from task time. Per task: query feature build (preprocess_ms) + comparisons (score_ms); total_ms measured independently. FASTA loading excluded."
+}

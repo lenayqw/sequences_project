@@ -1,0 +1,13 @@
+{
+  "version": "toy",
+  "note": "3 random queries of random_20 per species pair and split",
+  "seed": 0,
+  "counts": {
+    "queries": 84,
+    "genes": 1759
+  },
+  "files": {
+    "candidates.tsv": "ea620c583cf5815376019b44e84b7f65b2113bc7f4050f27537980dd83d61f55",
+    "queries.tsv": "209bc9c295651eeb30f463f324565814caeab07c624cecc020998831cd03beed"
+  }
+}

@@ -1,0 +1,13 @@
+method_id	k	n	split	top1	mrr	top1_ci_low	top1_ci_high
+dna_minhash	9	32	validation	0.3594	0.5533	0.3482	0.3711
+dna_minhash	9	64	validation	0.4052	0.5877	0.3933	0.4168
+dna_minhash	9	128	validation	0.4556	0.6252	0.4415	0.4681
+dna_minhash	9	256	validation	0.5034	0.6623	0.4876	0.5171
+dna_minhash	9	512	validation	0.5371	0.6873	0.5187	0.5536
+dna_minhash	9	1024	validation	0.5837	0.7207	0.5656	0.6006
+protein_minhash	4	32	validation	0.6905	0.7865	0.6738	0.7065
+protein_minhash	4	64	validation	0.7746	0.8493	0.7583	0.7886
+protein_minhash	4	128	validation	0.8459	0.8994	0.8311	0.8597
+protein_minhash	4	256	validation	0.8955	0.9333	0.8831	0.9082
+protein_minhash	4	512	validation	0.9296	0.9556	0.9197	0.9386
+protein_minhash	4	1024	validation	0.9445	0.9652	0.9349	0.9525

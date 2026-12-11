@@ -1,0 +1,15 @@
+run_id	method_id	target_species	n_genes	build_ms
+dna_jaccard-validation-warm-frozen	dna_jaccard	MOUSE	9947	9325.541
+dna_jaccard-validation-warm-frozen	dna_jaccard	CHICK	9956	9793.905
+dna_jaccard-validation-warm-frozen	dna_jaccard	DANRE	10663	9704.859
+dna_jaccard-validation-warm-frozen	dna_jaccard	DROME	6724	5420.785
+dna_jaccard-validation-warm-frozen	dna_jaccard	CAEEL	5516	3775.644
+dna_jaccard-validation-warm-frozen	dna_jaccard	DICDI	3694	2935.563
+dna_jaccard-validation-warm-frozen	dna_jaccard	YEAST	2680	2003.514
+dna_jaccard-validation-warm-frozen	dna_jaccard	ARATH	3630	2586.697
+dna_jaccard-validation-warm-frozen	dna_jaccard	ECOLI	1237	777.925
+dna_jaccard-validation-warm-frozen	dna_jaccard	SALTY	3927	2017.367
+dna_jaccard-validation-warm-frozen	dna_jaccard	PSEAE	3499	2486.307
+dna_jaccard-validation-warm-frozen	dna_jaccard	BACSU	2412	1211.117
+dna_jaccard-validation-warm-frozen	dna_jaccard	MYCTU	1589	879.302
+dna_jaccard-validation-warm-frozen	dna_jaccard	METJA	661	307.412

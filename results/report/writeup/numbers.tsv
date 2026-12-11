@@ -1,0 +1,30 @@
+section	name	writeup	meaning	computed	same
+5.1	adaptive_difference_100	-0.01	adaptive minus protein SW, 100 candidates (percentage points)	-0.01	True
+5.1	adaptive_difference_100_ci_low	-0.03	lower end of its 95% confidence interval	-0.03	True
+5.1	adaptive_difference_100_ci_high	0.01	upper end of its 95% confidence interval	0.01	True
+5.1	adaptive_batched_speedup_100	2.45	speedup with batched sketch comparison, 100 candidates	2.45	True
+5.2	protein_minhash_human_ecoli	90.7	protein MinHash, human-E. coli (%)	90.7	True
+5.2	protein_minhash_ecoli_metja	86.8	protein MinHash, E. coli-M. jannaschii (%)	86.8	True
+5.2	3di_minhash_lowest_pair	98.7	3Di MinHash, lowest of the 14 species pairs (%)	98.7	True
+5.2	3di_minhash_gain	4.9	3Di MinHash minus protein MinHash, random-negative (percentage points)	4.9	True
+5.2	protein_sw_random	99.9	protein SW, random-negative (%)	99.9	True
+5.2	3di_sw_random	99.9	3Di SW, random-negative (%)	99.9	True
+5.2	protein_minhash_paralog	90.1	protein MinHash, paralog-rich (%)	90.1	True
+5.2	3di_minhash_paralog	86.3	3Di MinHash, paralog-rich (%)	86.3	True
+5.2	protein_sw_paralog	94.5	protein SW, paralog-rich (%)	94.5	True
+5.2	3di_sw_paralog	87.8	3Di SW, paralog-rich (%)	87.7	False
+5.3	only_dna_random	1	queries only DNA SW ranks correctly, random-negative	1	True
+5.3	only_dna_paralog	76	queries only DNA SW ranks correctly, paralog-rich	76	True
+5.3	only_dna_paralog_share	1.4	the same as a share of all queries (%)	1.4	True
+5.3	only_dna_zebrafish	36	the same, human-zebrafish	36	True
+5.3	only_dna_zebrafish_share	3.8	the same as a share of the human-zebrafish queries (%)	3.8	True
+5.3	only_dna_chicken_share	0.4	the same, human-chicken (%)	0.4	True
+5.3	only_dna_mouse_share	0.4	the same, human-mouse (%)	0.3	False
+5.3	protein_sw_failures	208	queries protein SW ranks wrongly, paralog-rich	208	True
+5.3	margin_dna_correct	3.8	median score difference if DNA SW is correct (%)	3.8	True
+5.3	margin_dna_wrong	7.3	median score difference if DNA SW is also wrong (%)	7.3	True
+5.3	margin_zebrafish	2.2	median score difference if DNA SW is correct, human-zebrafish (%)	2.2	True
+5.3	pooled_dna_sw	92.3	DNA SW, paralog-rich, all queries together (%)	92.3	True
+5.3	pooled_protein_sw	96.2	protein SW, paralog-rich, all queries together (%)	96.2	True
+5.3	pooled_either_sw	97.6	DNA SW or protein SW correct (%)	97.6	True
+5.3	pooled_any_method	99.4	any of the nine methods correct (%)	99.4	True

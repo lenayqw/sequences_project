@@ -1,0 +1,53 @@
+{
+  "benchmark_version": "v2_k1000_hard",
+  "benchmark_manifest_sha256": "c1a8622ca6981a09fdb787052ccb6e04d37deb8cf4c59ec0f0df595101e56d2d",
+  "split": "test",
+  "methods": [
+    "3di_sw",
+    "3di_jaccard",
+    "3di_minhash"
+  ],
+  "config": {
+    "status": "frozen",
+    "methods": {
+      "3di_sw": {
+        "matrix_file": "configs/mat3di.out",
+        "gap_open": 10,
+        "gap_extend": 1
+      },
+      "3di_jaccard": {
+        "k": 4
+      },
+      "3di_minhash": {
+        "k": 4,
+        "n": 1024,
+        "seed": 42
+      }
+    }
+  },
+  "overrides": [],
+  "code_sha256": {
+    "scripts/run_3di_methods.py": "8dc7f7da70811c0dee210dcefce06f1445fe1a88f7df555a90386b78fc3467e0",
+    "src/alignment/sw.py": "582386c5188e6ad4cac8952dafbf204a20ae7d2882ff98b5f2b9af554082b854",
+    "src/sketch/kmers.py": "605908652eb01ca528e70e4aba388156cd2156fe41b28eed09fc3a09375046f5",
+    "src/sketch/minhash.py": "e56fdd8b6639c4763ee596af15319d1573d2cbff0c1f5c868f3ad63c0fd0d69e"
+  },
+  "command": "benchmark/scripts/run_3di_methods.py --data data/v2_k1000_hard --split test --methods 3di_sw 3di_jaccard 3di_minhash --workers 1 --warmup 10 --repeats 3 --out results/v2_k1000_hard/final_runs/structure-3di-test",
+  "host": "ccl486",
+  "cpu_model": "Intel(R) Xeon(R) Gold 6248R CPU @ 3.00GHz",
+  "workers": 1,
+  "warmup_tasks": 10,
+  "repeats": 3,
+  "cache_mode": "cold",
+  "timing_valid": true,
+  "versions": {
+    "python": "3.11.18",
+    "parasail": "1.3.4",
+    "pandas": "3.1.1"
+  },
+  "date_utc": "2026-12-11T03:15:58+00:00",
+  "n_tasks": 1922,
+  "n_pairs": 5766000,
+  "n_failed_pairs": 0,
+  "wall_seconds": 1052.1
+}

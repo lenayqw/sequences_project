@@ -1,0 +1,15 @@
+# Sketch and exact k-mer settings, chosen on random_6 validation (k by Top-1, n = smallest within 1 pp).
+# DNA k-mers are canonical; protein k is in amino acids.
+methods:
+  dna_jaccard:
+    k: 11
+  protein_jaccard:
+    k: 4
+  dna_minhash:
+    k: 9
+    n: 1024
+    seed: 42
+  protein_minhash:
+    k: 4
+    n: 1024
+    seed: 42

@@ -1,0 +1,15 @@
+run_id	method_id	target_species	n_genes	build_ms
+protein_minhash-test-warm-batched-frozen	protein_minhash	MOUSE	10324	4442.249
+protein_minhash-test-warm-batched-frozen	protein_minhash	CHICK	10242	4835.679
+protein_minhash-test-warm-batched-frozen	protein_minhash	DANRE	11042	4771.407
+protein_minhash-test-warm-batched-frozen	protein_minhash	DROME	6946	2912.183
+protein_minhash-test-warm-batched-frozen	protein_minhash	CAEEL	5783	2228.333
+protein_minhash-test-warm-batched-frozen	protein_minhash	DICDI	3781	1516.669
+protein_minhash-test-warm-batched-frozen	protein_minhash	YEAST	2794	1139.784
+protein_minhash-test-warm-batched-frozen	protein_minhash	ARATH	3952	1616.506
+protein_minhash-test-warm-batched-frozen	protein_minhash	ECOLI	3054	926.505
+protein_minhash-test-warm-batched-frozen	protein_minhash	SALTY	3929	1104.797
+protein_minhash-test-warm-batched-frozen	protein_minhash	PSEAE	3734	1093.086
+protein_minhash-test-warm-batched-frozen	protein_minhash	BACSU	2723	811.537
+protein_minhash-test-warm-batched-frozen	protein_minhash	MYCTU	1795	528.148
+protein_minhash-test-warm-batched-frozen	protein_minhash	METJA	787	202.949
